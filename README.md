@@ -15,10 +15,12 @@ Al iniciar una partida se solicitará un nombre o apodo y se permitirá seleccio
 La interfaz prioritaria será por consola. Si el tiempo lo permite, el grupo podrá incorporar posteriormente una interfaz gráfica mediante SDL3 manteniendo separada la lógica del juego de la presentación.
 
 ## Compilación y ejecución
-<!-- Completar con los comandos de compilación y ejecución y las dependencias necesarias -->
+Para compilar ingresar: gcc -Wall -Wextra -std=c99 -o Buscaminas Buscaminas.c
+Luego para ejecutar ./Buscaminas<!-- Completar con los comandos de compilación y ejecución y las dependencias necesarias -->
 
 ## Organización de datos y funciones
-<!-- Completar describiendo las estructuras, datos principales, funciones y flujo general del programa -->
+Bucaminas.c: Programa principal.
+interfaz.h - juego.h - ranking.h: Funciones aparte que complementan al programa principal.<!-- Completar describiendo las estructuras, datos principales, funciones y flujo general del programa -->
 
 ## Interfaz gráfica
-<!-- Completar solamente si finalmente se implementa la interfaz opcional con SDL3 -->
+Consola.<!-- Completar solamente si finalmente se implementa la interfaz opcional con SDL3 -->
